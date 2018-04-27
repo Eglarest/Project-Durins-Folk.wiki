@@ -3,7 +3,7 @@ Welcome to the Project-Durins-Folk wiki!
 
 Notes:
 
-+ https://spring.io/guides/gs/rest-service/
+* https://spring.io/guides/gs/rest-service/
 
 Project Celebdil:
 * Feel free to add requests to the requests section of the Projects page. I will filter and move them with progress.
